@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/ShaoAnLin/cpfilter#readme",
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.29.7",
     "@babel/preset-react": "^7.29.7",
     "jquery": "^3.7.1",
